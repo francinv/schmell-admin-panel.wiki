@@ -5,7 +5,7 @@ The admin panel quickly also got some other useful functions for managing the wo
 
 ## Introduction
 This is the Wiki for the Schmell Admin Panel. Here you will get information about:
-* Architecture (Database and Technology stack)
+* [Architecture (Technology stack and database)](https://github.com/francinv/schmell-admin-panel/wiki/Architecture)
 * API
 * Functions and how to use the app
 * Roadmap
